@@ -19,7 +19,7 @@ st.markdown("**Based on trained CatBoost models (No retraining involved)**")
 # =========================================================
 # MODEL DIRECTORY
 # =========================================================
-MODEL_DIR = r"E:\New folder\saved_models\basic_catboost"
+MODEL_DIR = "saved_models/basic_catboost"
 
 # =========================================================
 # FEATURES & TARGETS (EXACT SAME AS TRAINING)
